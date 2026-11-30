@@ -5,6 +5,6 @@
         <language>en_US</language>
         <protected>false</protected>
         <shortDescription>STRIDE Phase 2 demo</shortDescription>
-        <value>Promoted Dev to SIT by STRIDE</value>
+        <value>Old Dev text before the SIT fix</value>
     </labels>
 </CustomLabels>
